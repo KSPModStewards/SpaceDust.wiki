@@ -57,44 +57,40 @@ RESOURCEBAND
 
 This piece specifies how the band is distributed. Currently only two types are supported: **Uniform** and **Spherical**.
 ### Uniform
-Resources that are distributed uniformly throughout the SOI
+Resources that are distributed uniformly throughout the SOI. No parameters
 ```
 // Distribution model to use, can be Uniform or Spherical
-distributionType = Spherical
-
-
+distributionType = Uniform
 ```
 
 ### Spherical
+
+Resources are defined in a sphere constrained by latitude. Parameters defined below.
 ```
- // Distribution model to use, can be Uniform or Spherical
-    distributionType = Spherical
-
-    // These parameters are specific to the Spherical model
-    // -------
-    // Altitudes are in km from sea level
-    // Maximum altitude for a distribution
-    altUpperBound = 70000
-    // minimum altitude for a distribution
-    altLowerBound = 0
-    // peak of a distribution
-    altPeak = 0
-    // maximum variation of these altitudes (variation is by game seed)
-    altVariability = 0
-    // Falloff for altitude, can be Linear or None
-    altFalloffType = Linear
-
-    // lats in degrees
-    // Maximum latitude for a distribution
-    latUpperBound = 90
-    // Minimum latitude for a distribution
-    latLowerBound = -90
-    // peak of a distribution
-    latPeak = 0
-    // maximum variation of these latitudes (variation is by game seed)
-    latVariability = 0
-    // Falloff for latitude, can be Linear or None
-    latFalloffType = None
+// Distribution model to use, can be Uniform or Spherical
+distributionType = Spherical
+// Altitudes are in km from sea level
+// Maximum altitude for a distribution
+altUpperBound = 70000
+// minimum altitude for a distribution
+altLowerBound = 0
+// altitude peak of a distribution
+altPeak = 0
+// maximum variation of these altitudes (variation is by game seed)
+altVariability = 0
+// Falloff for altitude, can be Linear or None
+altFalloffType = Linear
+// lats in degrees
+// Maximum latitude for a distribution
+latUpperBound = 90
+// Minimum latitude for a distribution
+latLowerBound = -90
+// latitude peak of a distribution
+latPeak = 0
+// maximum variation of these latitudes (variation is by game seed)
+latVariability = 0
+// Falloff for latitude, can be Linear or None
+latFalloffType = None
 ```
 
 # Example
