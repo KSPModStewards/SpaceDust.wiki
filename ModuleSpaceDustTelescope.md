@@ -1,10 +1,10 @@
 A remote discovery scanner that targets CelestialBodies to reveal their resources. 
 
 # Fields
-* `PowerCost`: 
-* `ScanAnimationName`:
-* `ObjectiveSize`:
-* `FieldOfView`:
+* `PowerCost`: Cost to run the scanner in EC/s
+* `ScanAnimationName`: Animation for the scanner (on/off)
+* `ObjectiveSize`: Size of the mirror/aperture in m
+* `FieldOfView`: Field of view in radians. 
 * `SLOT`
   * `name`: name of the slot.
   * `Instrument`: name of the instrument in the slot. Needs to map to something in the Instrument List. 
