@@ -51,6 +51,10 @@ RESOURCEBAND
   remoteDiscoveryScale = 0.75
   // Rate at which we identify remotely (1.0 = full speed)
   remoteIdentifyScale = 0.75
+  // The amount of science given from discovery. Overrides the value in SpaceDustSettings.cfg
+  discoveryScienceReward = 5
+  // The amount of science given from identification. Overrides the value in SpaceDustSettings.cfg
+  identifyScienceReward = 10
 }
 ```
 ## Distributions
