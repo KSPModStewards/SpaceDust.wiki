@@ -23,5 +23,7 @@ Change `SpaceDustSettings.cfg` to affect global settings.
 * `SetAllDiscovered`: Set if all resources will be discovered by default
 * `SetAllIdentified`: Set if all resources will be identified by default
 * `ResourceVisibilities`: List of resources to be shown in the UI. Of the form `name = Oxidizer`. Only Resources listed here will be shown. 
-* `BaseTelescopeDiscoverRate`: Scalar for the rate at which telescopes perform identification and discovery. Lower it to make everything discover more slowly. 
+* `BaseTelescopeDiscoverRate`: Scalar for the rate at which telescopes perform identification and discovery. Lower it to make everything discover more 
+* `BaseDiscoverScienceReward`: Base science reward for discovering bands
+* `BaseIdentifyScienceReward`: Base science reward for identifying bands
 
