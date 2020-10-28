@@ -1,4 +1,4 @@
-Space Dust telescope instruments are installed onto telescopes in order to discover resources. They are stored in a separate set of configs so that multiple parts can use them. You can find them [here](https://github.com/ChrisAdderley/SpaceDust/blob/master/GameData/SpaceDust/SpaceDustInstruments.cfg), but fundamentally new instruments can be in any file as long as they are a correcly defined `SPACEDUST_INSTURMENT` node.
+Space Dust telescope instruments are installed onto telescopes in order to discover resources. They are stored in a separate set of configs so that multiple parts can use them. You can find them [here](https://github.com/ChrisAdderley/SpaceDust/blob/master/GameData/SpaceDust/SpaceDustInstruments.cfg), but fundamentally new instruments can be in any file as long as they are a correctly defined `SPACEDUST_INSTRUMENT` node.
 
 # Fields
 
